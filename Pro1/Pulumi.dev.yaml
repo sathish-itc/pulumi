@@ -1,0 +1,6 @@
+config:
+  azure-native:location: WestUS2
+  python:virtualenv: venv
+  pro2:resource_group_name: rg-pulumi-dev
+  pro2:storage_account_name:
+    secure: AAABAOFSl0t4u/ru3/hMsbTX2GufRrBFqwnoBKlOFyx42CZfNaDjucBxlA==
